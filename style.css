@@ -1,0 +1,508 @@
+@font-face{
+    font-family: 'Gilroy';
+    src: url("/gilroy/Gilroy-Bold.ttf") format('truetype');
+}
+:root{
+    --bg-color:#FDEDD0;
+    --font-color: #002A48;
+    --btnColor: #003459;
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+html, body {
+  overflow-x: hidden;
+}
+
+/* Navbar  */
+.navbar{
+    font-family: 'Gilroy';
+    border-top: 8px solid white;
+ 
+}
+.navbar-nav{
+  margin-left: 10%;
+  margin-right: 10%;
+}
+.navbar li a{
+    color: var(--font-color);
+    font-family:'Gilroy '!important;
+}
+input[type="search" ] {
+    font-size: 12px;
+}
+.d-flex .btn{
+    color: white;
+    background-color:var(--btnColor);
+     font-size: 12px;
+}
+.d-flex .btn:hover{
+    color: white;
+}
+.navbar .navbar-toggler{
+    color: var(--bg-color);
+}
+.navbar-toggler span{
+    background-color: var(--btnColor);
+    
+}
+#carouselExampleIndicators{
+    height:55vh;
+}
+
+/*  landing */
+#container{
+    width: 100vw;
+    background: var(--bg-color);
+    border-radius: 1rem;
+    height: 527px;
+    position: absolute;
+    top: 0;
+   
+
+}
+.container p{
+    font-size: 0.5rem;
+    color: #242B33;
+}
+
+#btn5{
+    color: var(--font-color);
+    text-transform: capitalize;
+    
+}
+#View{
+    color: var(--font-color);
+    background-color:transparent;
+     font-size: 12px;
+     border: 1px solid #003459;
+}
+.pt-5 .position-absolute {
+    top: 16%;
+  
+}
+
+/* responsive */
+
+@media (max-width : 480px ){
+  #container {
+    height: 787px ;
+    display:  block !important;
+  
+  }
+  #container h1{
+    font-size:48px;
+  }
+  .pt-5{
+    margin-left: 16px  !important;
+    text-align: left;
+  }
+  .btn{
+    width: 200px ;
+    margin-left: 8px 
+  }
+  .ms-5 {
+    width: 500px !important ;
+    height: 355px;
+   margin-top: -10%;
+
+
+  }
+  .pt-5  img:nth-child(2){
+    width: 500px !important ;
+    height: 350px ;
+    top: 55%;
+    margin-left: -50%;
+
+
+
+
+  }
+
+}
+
+
+/*  */
+.pets{
+    padding-top: 500px;
+}
+.row{
+   
+    gap: 0.75rem;
+}
+.col{
+    text-align: justify;
+    background-color: white;
+    box-shadow: 1px 4px 4px 1px #c5c5c3;
+    border-radius: 16px;
+    padding-top: 0.25rem;
+ 
+   
+}
+.col h4{
+    font-size: 16px ;
+    color: var(--btnColor);
+    font-weight: bold;
+    margin-left: 2px;
+    margin-top: 4px ;
+
+}
+.col pre{
+    font-size: 14px;
+    color: #667479;
+}
+.col img{
+    margin-top: 0.5rem ;
+    width: 250px;
+}
+ @media (max-width:480px ){
+  .pets{
+    padding-top: 740px;
+    padding-left: 16px ;
+}
+
+.row{
+  width: 100%;
+     display: grid !important;
+     grid-template-columns: 1fr 1fr !important;
+}
+.col{
+  overflow-x: hidden;
+}
+.col img{
+  width: 98%;
+}
+
+ }
+/* more frind  */
+#More{
+    height: 326px ;
+    background: url('img/Banner\ \(1\).png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 60px ;
+    border-radius: 16px;
+}
+/* our product */
+.free{
+    display: flex;
+    justify-content: space-evenly;
+    width: 240px;
+    background-color: #FCEED5;
+    height:auto;
+    margin-bottom: 16px;
+    padding:4px ;
+}
+.free img{
+    width: 20px;
+    height: 20px;
+  
+}
+#More .btn1 ,#pet .btn1{
+    border: 1px solid var(--btnColor);
+    color: var(--btnColor);
+    font-size: 10px;
+}
+#More .btn2 ,#pet .btn2{
+   color: white;
+   background-color: var(--btnColor);
+   font-size: 10px;
+}
+
+ @media (max-width:480px ){
+  #More{
+    background-image: url('img/Banner\ \(3\).png');
+    height: 850px;
+    overflow-x: hidden;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 60px ;
+    border-radius: 16px;
+    
+  }
+  .morefriend{
+    margin-top: 40px ;
+  }
+  .morefriend h1,h2,p,.btn1,.btn2{
+    text-align: center !important; 
+  
+
+  }
+  .morefriend p{
+    width: 400px !important;
+    margin-left: 0 !important;
+    text-align: center !important;
+  }
+  .btn1 ,.btn2{
+    margin-bottom: 6px ;
+    width: 150px ;
+
+  }
+
+ }
+  @media (max-width:480px ){
+    #pet{
+        
+         margin-top: 60px  !important;
+         border-radius: 16px !important;
+         height: 500px !important;
+         width: 100% !important;
+         margin-left: -5% !important;
+    }
+    #pet .text-start .ms-2{
+      width: 40px  !important;
+      height: 40px !important;
+
+
+    }
+    .text-start h2{
+      color: #002A48 !important;
+      
+    
+    }
+    }
+  .text-start  p {
+    width: 400px !important;
+    margin-left: 0 !important;
+  }
+   .text-start .btn1 , .text-start  .btn2{
+    margin-bottom: 6px  !important;
+    width: 150px  !important;
+    
+
+  }
+   .text-start span{
+    margin-left: 24px !important;
+   }
+  
+/* ------ */
+.card{
+    box-shadow: 1px 1px 5px 1px #c5c5c3;
+}
+@media (max-width : 480px ){
+  #card{
+    display: block !important;
+    padding-left: 0 !important;
+    margin-left: 0 !important;
+
+  }
+  #card .card{
+    margin-bottom: 16px !important;
+  }
+  .card-body h2,p{
+    text-align: left !important;
+  }
+
+ 
+}
+@media (max-width : 480px ){
+  #pets{
+    padding:0 !important;
+    padding-top: 24px !important;
+    padding-left: 16px !important;
+  }
+  .free{
+    width: 100%;
+  }
+}
+ @media (max-width:480px ){
+  #pet{
+    background-image: url('');
+  }
+ }
+/* pet saller */
+#pet{
+    height: 326px ;
+    background: url('img/Banner\ \(2\).png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 60px ;
+    border-radius: 16px;
+}
+#pet span{
+    color: #003459;
+}
+/* footer */
+.footer-bets {
+  margin-top: 100px;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8eecf;
+  border-radius: 16px  16px 0 0;
+  width: 90vw;
+  padding: 0;
+  
+}
+
+.footer {
+  padding: 40px;
+  background-color: #f8eecf;
+  border-radius: 40px 40px 0 0;
+  text-align: center;
+}
+
+/* Subscribe box */
+.subscribe-box {
+  background-color: #023047;
+  color: white;
+  padding: 30px;
+  border-radius: 15px;
+  max-width: 900px;
+  margin: 0 auto 40px;
+  text-align: left;
+}
+
+.subscribe-box h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom:10px;
+  width: 40%;
+  line-height: 32px ;
+}
+
+.subscribe-input {
+  display: flex;
+  background-color: white;
+  width: 60%;
+  border-radius: 16px;
+}
+
+.subscribe-input input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  margin: 12px;
+
+}
+
+.subscribe-input button {
+  background-color: #023047;
+  color: white;
+  border: 2px solid white;
+  border-radius: 10px;
+  padding: 10px;
+  cursor: pointer;
+  font-weight: 500;
+  margin: 12px;
+}
+
+/* Links section */
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1000px;
+  margin: 0 auto 40px;
+  flex-wrap: wrap;
+}
+
+.footer-links ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  padding: 0;
+  margin: 15px 0;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+}
+
+.footer-links img {
+  width: 24px;
+  height: 24px;
+}
+
+/* Bottom part */
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1000px;
+  margin: 0 auto;
+  border-top: 1px solid #ccc;
+  padding-top: 20px;
+  text-align: left;
+}
+
+.footer-bottom p {
+  color: #555;
+  font-size: 14px;
+}
+
+.footer-bottom .logo h2 {
+  font-size: 22px;
+  color: #023047;
+  margin: 0;
+}
+
+.footer-bottom .logo span {
+  color: #023047;
+}
+
+.footer-bottom .logo p {
+  font-size: 12px;
+  color: #777;
+  margin-top: 4px;
+}
+
+.policies a {
+  text-decoration: none;
+  color: #555;
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+.policies a:hover {
+  text-decoration: underline;
+}
+.fa-brands {
+  font-size: 24px;
+  color: #003459;
+  margin: 0 10px;
+  transition: color 0.3s ease;
+}
+
+.fa-brands:hover {
+  color: #00a8e8;
+}
+
+@media (max-width: 480px) {
+  .subscribe-box {
+    text-align: center;
+    justify-content: center;
+  }
+
+  .subscribe-input {
+    display: block;
+  }
+  .subscribe-input input{
+    height: 50px;
+    width: 150px;
+  }
+  .subscribe-input button{
+    height: 50px;
+  }
+
+  }
+
+  .footer-links {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+
+
